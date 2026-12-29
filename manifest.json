@@ -1,9 +1,9 @@
 {
   "id": "graph-pie-nodes",
   "name": "Graph Pie Nodes",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "minAppVersion": "1.4.0",
   "description": "Splits graph nodes into equal color slices when a note matches several color groups.",
-  "author": "local",
+  "author": "40-ka",
   "isDesktopOnly": false
 }
