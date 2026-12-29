@@ -1,4 +1,4 @@
-const { Plugin, TFile, getAllTags } = require('obsidian');
+const { Plugin, TFile, getAllTags, moment } = require('obsidian');
 
 // Разбор запроса группы. Возвращает функцию (file, cache) => boolean или null, если не поддерживается.
 function compile(query) {
@@ -108,7 +108,9 @@ module.exports = class GraphPieNodes extends Plugin {
           if (!g.query?.trim()) continue;
           const match = compile(g.query.trim());
           if (match) this.groups.push({ match, rgb: g.color.rgb });
-          else console.warn('Graph Pie Nodes: запрос не поддерживается:', g.query);
+          else console.warn(moment.locale().startsWith('ru')
+            ? 'Graph Pie Nodes: запрос не поддерживается:'
+            : 'Graph Pie Nodes: unsupported query:', g.query);
         }
       }
 
