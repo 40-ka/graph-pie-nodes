@@ -9,3 +9,5 @@ By default, Obsidian colors a graph node using only the first matching rule from
 1. Enable the plugin.
 2. Open **Graph View** (or Local Graph) and set up your **Groups** as usual.
 3. Any note matching two or more groups will automatically split its color equally.
+
+<img width="1286" height="315" alt="image" src="https://github.com/user-attachments/assets/db7fddfc-2c32-4510-8c87-9ec7c567477f" />
